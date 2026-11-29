@@ -1,0 +1,13 @@
+{
+  "name": "netfeel-video-studio",
+  "version": "1.0.0",
+  "description": "Real-source B-roll and semantic variety-show talking-head editing",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "1.58.2"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "网感口播·素材融合"
+  short_description: "从上传口播到真实素材检索、综艺字效与语义动效，交付成片和可编辑工程"
+  default_prompt: "用 $netfeel-video-studio 剪辑我上传的口播，沿用已确认的综艺字效，自动匹配可核实的真实图片和视频，默认1.1倍原声，交付MP4与可编辑工程。"

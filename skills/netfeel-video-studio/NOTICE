@@ -1,0 +1,5 @@
+Includes local netfeel-talking-head-edit and script-to-broll workflow code, plus the semantic composition engine developed for this skill.
+Fonts retain their separate OFL licenses in assets/fonts.
+IBM Plex Sans SC and Inter retain the copyright and OFL notices bundled with the original netfeel skill. Noto Serif SC retains OFL-Noto-Serif.txt. Generated subsets are renamed Netfeel Sans SC / Netfeel Serif SC.
+Bundled sound effects come from Freesound CC0 works. See assets/sfx/catalog.json for creator, source, and license.
+No user recordings, private reference sounds, API keys, node_modules, or private project files are included in the distributable.

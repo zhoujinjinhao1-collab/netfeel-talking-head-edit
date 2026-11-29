@@ -1,0 +1,85 @@
+{
+  "styles": [
+    {
+      "id": "paper",
+      "title": "纸白档案",
+      "types": [
+        "资料解读",
+        "经验分享"
+      ]
+    },
+    {
+      "id": "navy",
+      "title": "深蓝编辑部",
+      "types": [
+        "资料解读",
+        "观点评论"
+      ]
+    },
+    {
+      "id": "coral",
+      "title": "珊瑚综艺",
+      "types": [
+        "经验分享",
+        "观点评论"
+      ]
+    }
+  ],
+  "motions": {
+    "question": [
+      "write",
+      "tickets"
+    ],
+    "explain": [
+      "write",
+      "tickets"
+    ],
+    "decision": [
+      "press",
+      "shake"
+    ],
+    "turn": [
+      "shake",
+      "press"
+    ],
+    "steps": [
+      "stage",
+      "tickets"
+    ],
+    "condition": [
+      "connect"
+    ],
+    "evidence": [
+      "native"
+    ]
+  },
+  "sounds": {
+    "write": [
+      "title-click",
+      "key-taps"
+    ],
+    "tickets": [
+      "title-bubble",
+      "title-click"
+    ],
+    "press": [
+      "soft-hit",
+      "title-bubble"
+    ],
+    "shake": [
+      "soft-hit"
+    ],
+    "stage": [
+      "panel-glide",
+      "title-click"
+    ],
+    "connect": [
+      "data-ping",
+      "title-click"
+    ],
+    "native": [
+      "paper-turn",
+      "panel-glide"
+    ]
+  }
+}
