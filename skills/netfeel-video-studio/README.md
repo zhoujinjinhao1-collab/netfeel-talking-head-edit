@@ -9,7 +9,7 @@
 
 ## 安装
 
-下载仓库中的独立 ZIP，解压后将其中的 `netfeel-video-studio` 目录移入 `~/.codex/skills/`。Windows 通常是 `%USERPROFILE%\.codex\skills\`。使用自定义 Codex 技能目录时放入对应的 `skills/`。
+下载[独立 ZIP](../../downloads/netfeel-video-studio.zip?raw=true)，解压后将其中的 `netfeel-video-studio` 目录移入 `~/.codex/skills/`。Windows 通常是 `%USERPROFILE%\.codex\skills\`。使用自定义 Codex 技能目录时放入对应的 `skills/`。
 
 需要 Python 3.12+、Node.js 18+、FFmpeg/ffprobe，以及 Chrome、Edge 或 Playwright Chromium。打开技能目录后执行下面的命令。已有带时间码的字幕时，可省略 `--with-asr`。首次本地转写通常需要联网下载语音模型。
 
@@ -31,6 +31,8 @@ python scripts/setup.py --with-asr
 制作 9:16、1.1 倍速竖屏，保留原声和简体字幕。先交 25 秒样片。
 ```
 
-给现成工程重抽时，可指定段落和新种子。手选声音和其他已确认段落沿用。脚本用法见 [三库与语义动作](references/direction.md)。本地测试可在技能目录运行 `python scripts/demo.py 新演示目录`，生成无用户素材的演示工程及 MP4。有运行环境后，整个示例可纯本地渲染。
+解压后可在浏览器打开 [三库图鉴](assets/direction/atlas.html)，重播动作、切换灰色白模或账号风格，并试听对应声音。
+
+给现成工程重抽时，可指定段落和新种子。手选声音和其他已确认段落沿用。脚本用法见 [三库与语义动作](references/direction.md)。本地测试可用已安装依赖的 Python 运行 `scripts/demo.py 新演示目录`，生成无用户素材的演示工程及 MP4。有运行环境后，整个示例可纯本地渲染。
 
 公开包包含 MIT 代码、OFL 字体和 CC0 音效。所有素材许可和作者可在 [NOTICE](NOTICE) 和音效目录找到。用户自带参考声音的用途由各项目单独记录。

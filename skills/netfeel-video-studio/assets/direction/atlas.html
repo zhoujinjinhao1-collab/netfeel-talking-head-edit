@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>网感口播三库图鉴</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f2ea;color:#192a26;font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1020px;margin:auto;padding:26px clamp(12px,4vw,42px)}h1{font-size:clamp(26px,5vw,44px);margin:0 0 12px}h2{font-size:21px;margin:0 0 10px}form{margin:16px 0 24px}label{margin-right:6px}select,button{margin:6px 6px 0 0;border:1px solid #61786d;background:#fff;color:inherit;padding:8px;border-radius:5px;font:inherit}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(248px,100%),1fr));gap:14px}
+article{border:1px solid #b4c4ba;padding:14px;border-radius:8px;background:#fff}
+.screen{display:grid;place-content:center;overflow:hidden;margin:10px 0;aspect-ratio:9/12;border-radius:4px;text-align:center;padding:12px;background:var(--bg,#202123);color:var(--fg,#fff);font-size:27px;font-weight:720}
+.screen span{display:block;margin:6px 0;border-bottom:2px solid var(--accent,#aaa);padding:2px;min-width:100px}
+main[data-theme=paper]{--bg:#f0e8d8;--fg:#20302c;--accent:#b33f31}
+main[data-theme=navy]{--bg:#17263b;--fg:#e4f5f2;--accent:#aeeed1}
+main[data-theme=coral]{--bg:#3d211e;--fg:#fff4de;--accent:#ff9678}
+main[data-theme=navy] .screen span{padding:4px 12px;border:1px solid var(--accent)}
+main[data-theme=coral] .screen span{border-radius:14px;background:#fff5de;color:#3d211e;transform:rotate(-3deg)}
+.run.write span{animation:write .49s steps(9,end) both}.run.shake span{animation:shake .42s both}
+.run.connect span{animation:slide .38s both}.run.connect span+span{animation-delay:.53s}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes shake{0%,100%{transform:none}24%{transform:translateX(-10px) rotate(-4deg)}52%{transform:translateX(6px) rotate(2deg)}73%{transform:translateX(-3px)}}
+@keyframes slide{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+audio{width:100%;height:34px;display:block;margin:7px 0}
+@media(prefers-reduced-motion:reduce){.run span{animation:none!important}}
+</style>
+</head>
+<body><main>
+<h1>网感口播三库图鉴</h1>
+<form><label for="theme">预览风格</label><select id="theme"><option value="gray">灰色白模</option><option value="paper">纸白档案</option><option value="navy">深蓝编辑部</option><option value="coral">珊瑚综艺</option></select></form>
+<div id="grid">
+<article><h2>写入</h2><div class="screen write run"><span>先看条件</span></div><p>信息跟着台词出现，让观众有时间读完。</p><button type="button">重播动作</button><audio controls preload="none" src="../sfx/key-taps.wav" aria-label="试听键盘声"></audio></article>
+<article><h2>短震</h2><div class="screen shake run"><span>关键转折</span></div><p>情绪落下后恢复稳定，留出看表情的时间。</p><button type="button">重播动作</button><audio controls preload="none" src="../sfx/soft-hit.wav" aria-label="试听重音"></audio></article>
+<article><h2>条件扣合</h2><div class="screen connect run"><span>适用范围</span><span>实际要求</span></div><p>先展示前提，再揭示与它相连的要求。</p><button type="button">重播动作</button><audio controls preload="none" src="../sfx/data-ping.wav" aria-label="试听提示音"></audio></article>
+</div>
+</main><script>
+const page=document.querySelector('main');
+document.querySelector('#theme').onchange=event=>{page.dataset.theme=event.target.value};
+for(const button of document.querySelectorAll('button'))button.onclick=()=>{
+  const screen=button.parentElement.querySelector('.screen');
+  screen.classList.remove('run');
+  void screen.offsetWidth;
+  screen.classList.add('run');
+};
+</script></body></html>

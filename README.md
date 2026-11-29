@@ -9,6 +9,7 @@
 | 技能 | 主要风格 | 入口 |
 |---|---|---|
 | 网感口播剪辑 | 分层字效、语义推近、HTML/JS 工程 | [根目录技能](SKILL.md) |
+| 网感口播工作室 | 三库匹配、情绪字效、自带音效、真实素材和可编辑工程 | [netfeel-video-studio](skills/netfeel-video-studio/README.md) · [下载 ZIP](downloads/netfeel-video-studio.zip?raw=true) |
 | 口播图解剪辑 | 动态对照、步骤、公式和证据图 | [talking-head-infographics](skills/talking-head-infographics/SKILL.md) |
 | 浅色口播剪辑 | 米白与浅绿、圆角卡片、人物小窗、分步信息图 | [light-talk-video-edit](skills/light-talk-video-edit/README.md) · [下载 ZIP](downloads/light-talk-video-edit.zip?raw=true) |
 
